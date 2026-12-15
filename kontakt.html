@@ -14,7 +14,6 @@
 </head>
 
 <body>
-
     <header>
         <a href="index.html" class="logo">POLJE<br>OBLIK</a>
 
@@ -23,6 +22,27 @@
             <a href="about.html">About</a>
             <a href="preference.html">Preference</a>
             <a href="kontakt.html" class="trenutna">Kontakt</a>
-        </nav>
+    </nav>
     </header>
+    <main>
+        <section class="stran kontakt">
+            <p class="oznaka">03 / KONTAKT</p>
+            <h1>Povej<br>nam več.</h1>
+            <form action="mailto:poljeoblik@example.com" method="post" enctype="text/plain">
+                <label for="ime">Ime</label>
+                <input type="text" id="ime" name="ime" required>
+                <label for="email">E-pošta</label>
+                <input type="email" id="email" name="email" required>
+                <label for="sporocilo">Sporočilo</label>
+                <textarea id="sporocilo" name="sporocilo" rows="6"></textarea>
+                <button type="submit">Pošlji sporočilo →</button>
+            </form>
+        </section>
+    </main>
+    <footer>
+        <p>Polje oblik · Kranj</p>
+        <p>Avtor: Miha Dolenc</p>
+    </footer>
+</body>
+</html>
 
